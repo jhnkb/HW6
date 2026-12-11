@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>{{ title }}</title>
+
+    <link rel="icon" type="image/svg+xml" href="/images/logo.svg">
+    <link rel="stylesheet" href="/style/variables.css">
+    <link rel="stylesheet" href="/style/style.css">
+
+    {% if pageCSS %}
+        <link rel="stylesheet" href="/style/{{ pageCSS }}">
+    {% endif %}
+
+    <script src="/theme.js" defer></script>
+</head>
+
+<body>
+
+    {% if not homepage %}
+        {% include "nav.njk" %}
+    {% endif %}
+
+    {{ content | safe }}
+
+    {% include "footer.njk" %}
+
+</body>
+</html>

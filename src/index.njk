@@ -1,0 +1,31 @@
+---
+layout: layout.njk
+permalink: index.html
+title: John's Webpage - Homepage
+pageCSS: home.css
+homepage: true
+---
+
+<button type="button" id="theme-toggle" hidden>
+    ☾ Dark mode
+</button>
+
+<main>
+    <img class="logo" src="/images/logo.svg" alt="Cartoon illustration of June, my dog">
+
+    <h1>hi, i'm john</h1>
+
+    <p id="description">cs student &bull; bioinformatics &bull; dog enthusiast</p>
+
+    <nav id="homepage-navigation" aria-label="Homepage Navigation">
+        <ul>
+            {% for item in navigation %}
+                {% if item.url != "/" %}
+                    <li {% if item.url == "/meetjune.html" %}class="meetjune"{% endif %}>
+                        <a href="{{ item.url }}">{{ item.label }}</a>
+                    </li>
+                {% endif %}
+            {% endfor %}
+        </ul>
+    </nav>
+</main>

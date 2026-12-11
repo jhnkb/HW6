@@ -1,0 +1,36 @@
+---
+layout: layout.njk
+permalink: /projects/index.html
+title: John's Webpage - Projects
+pageCSS: projects.css
+---
+
+<main>
+    <h1>projects</h1>
+
+    <section aria-label="Project Gallery">
+
+        {% for project in collections.projects %}
+            <project-card>
+                <article class="{{ project.data.category }}">
+                    <figure>
+                        <img
+                            src="{{ project.data.image }}"
+                            alt="{{ project.data.imageAlt }}">
+
+                        <figcaption>
+                            {{ project.data.caption }}
+                        </figcaption>
+                    </figure>
+
+                    <h2>{{ project.data.title }}</h2>
+
+                    <p>{{ project.data.summary }}</p>
+
+                    <a href="{{ project.url }}">View Project</a>
+                </article>
+            </project-card>
+        {% endfor %}
+
+    </section>
+</main>

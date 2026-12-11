@@ -1,0 +1,9 @@
+[
+    { "label": "home", "url": "/" },
+    { "label": "about", "url": "/about.html" },
+    { "label": "projects", "url": "/projects/" },
+    { "label": "journal", "url": "/journal.html" },
+    { "label": "resume", "url": "/resume.html" },
+    { "label": "contact", "url": "/form-with-js.html" },
+    { "label": "meet june!", "url": "/meetjune.html" }
+]

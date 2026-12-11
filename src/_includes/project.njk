@@ -1,0 +1,25 @@
+---
+layout: layout.njk
+pageCSS: projectpages.css
+---
+
+<main>
+    <article>
+        <picture>
+            <source
+                media="(max-width: 600px)"
+                srcset="{{ mobileImage }}">
+            <img
+                src="{{ image }}"
+                alt="{{ imageAlt }}">
+        </picture>
+
+        <h1>{{ title }}</h1>
+
+        {{ content | safe }}
+
+        <p>
+            <a href="/projects/">Back to Projects</a>
+        </p>
+    </article>
+</main>
