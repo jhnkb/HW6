@@ -1,3 +1,4 @@
-https://github.com/jhnkb/CSE134B-HW5
-https://cse134b-hw5.vercel.app/
-https://cse134b-hw5.vercel.app/meetjune.html
+https://github.com/jhnkb/HW6
+https://hw-6-ruby.vercel.app/
+https://hw-6-ruby.vercel.app/projects/
+https://hw-6-ruby.vercel.app/meetjune.html
